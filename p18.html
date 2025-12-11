@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let loan: number = 50000;
+let monthlyRate = 0.01; // 1%
+let months = 12;
+
+let emi =
+  (loan * monthlyRate * parseInt(1 + monthlyRate, months)) /
+  (Math.pow(1 + monthlyRate, months) - 1);
+
+console.log("EMI =", emi);
+
+    </script>
+</body>
+</html>
